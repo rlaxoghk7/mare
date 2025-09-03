@@ -1,0 +1,97 @@
+#bo_list,
+#bo_v,
+#bo_w,
+#bo_gall{
+    margin: 100px auto !important;
+    padding: 0 15px;
+}
+
+#faq_sch,
+#bo_cate,
+#faq_wrap,
+#bo_list,
+#bo_v,
+#bo_w,
+#bo_gall{
+    font-family: Arial, Helvetica, sans-serif
+}
+
+
+#bo_w .write_div input{
+    margin-top: 0 !important;
+}
+
+#bo_w .write_div label{
+    margin-bottom: 0 !important;
+}
+
+#bo_list_total{
+    border-radius: 0;
+}
+
+a.btn_b02,
+.btn_b02,
+.btn_submit,
+a.btn_admin,
+.btn_admin,
+.btn,
+.btn_b01{
+    font-family: Arial, Helvetica, sans-serif;
+    border-radius: 0;
+}
+
+a.btn_b02,
+.btn_b02,
+.btn_submit{
+    background: #292929;
+}
+
+a.btn_b02:hover,
+.btn_b02:hover{
+    background: #131313;
+    color: #fff;
+}
+
+a.btn_admin,
+.btn_admin{
+    background: #949494;
+}
+
+a.btn_admin:hover,
+.btn_admin:hover,
+.btn_submit:hover{
+    background: #636363;
+    color: #fff;
+}
+
+#wrap.board .slide_type1{
+    height: 500px !important;
+}
+
+#bo_v_img img{
+    max-width: 100%;
+}
+
+a.btn_b01:hover,
+.btn_b01:hover{
+    color: #fff;
+    background: #6c709a;
+}
+
+@media(max-width: 768px){
+    #wrap.board .slide_type1{
+        height: 300px !important;
+    }
+
+    #bo_list,
+    #bo_v,
+    #bo_w{
+        margin: 20px auto !important;
+        padding: 0 10px;
+    }
+
+    #bo_gall{
+        padding: 0;
+        margin: 20px auto !important;
+    }
+}
